@@ -4,6 +4,7 @@
         "name": "LisaWeb",
         "image": "https://raw.githubusercontent.com/mdbench/LisaWeb/refs/heads/main/LisaWeb.jpg",
         "link": "https://raw.githubusercontent.com/mdbench/LisaWeb/refs/heads/main/LisaWeb.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/LisaWeb/refs/heads/main/README.md",
         "url": "https://demos.matthewbenchimol.com/LisaWeb/",
         "settings": "",
         "notes": "Managing this platform is under development.",
@@ -12,13 +13,15 @@
         "brief": "Allows users to manage files in their web browser.",
         "abstract": "Users want a secure file manager that works. LisaWeb allows users to quickly deploy and manage their files.",
         "explanation": "LisaWeb is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
-        "license": "GPL-3.0 license"
+        "license": "GPL-3.0 license",
+        "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"200\" fill=\"#0b0b0e\"/><g stroke=\"#27272a\" stroke-width=\"1\" fill=\"none\"><line x1=\"20\" y1=\"20\" x2=\"380\" y2=\"180\"/><line x1=\"380\" y1=\"20\" x2=\"20\" y2=\"180\"/></g><path d=\"M 96 42 L 156 42 L 172 56 L 304 56 L 304 152 L 96 152 Z\" fill=\"#121216\" stroke=\"#38bdf8\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"162\" y1=\"56\" x2=\"162\" y2=\"152\" stroke=\"#3f3f46\" stroke-width=\"1.4\"/><g stroke=\"#c084fc\" stroke-width=\"1.8\" stroke-linecap=\"round\"><line x1=\"112\" y1=\"76\" x2=\"144\" y2=\"76\"/><line x1=\"118\" y1=\"96\" x2=\"148\" y2=\"96\"/><line x1=\"118\" y1=\"116\" x2=\"142\" y2=\"116\"/><line x1=\"112\" y1=\"136\" x2=\"146\" y2=\"136\"/></g><rect x=\"178\" y=\"72\" width=\"50\" height=\"30\" rx=\"4\" fill=\"#18181c\" stroke=\"#10b981\" stroke-width=\"1.4\"/><rect x=\"238\" y=\"72\" width=\"50\" height=\"30\" rx=\"4\" fill=\"#18181c\" stroke=\"#38bdf8\" stroke-width=\"1.4\"/><rect x=\"178\" y=\"110\" width=\"50\" height=\"30\" rx=\"4\" fill=\"#18181c\" stroke=\"#38bdf8\" stroke-width=\"1.4\"/><rect x=\"238\" y=\"110\" width=\"50\" height=\"30\" rx=\"4\" fill=\"#18181c\" stroke=\"#c084fc\" stroke-width=\"1.4\"/><text x=\"200\" y=\"182\" fill=\"#a1a1aa\" font-family=\"monospace\" font-size=\"9\" text-anchor=\"middle\" letter-spacing=\"1.5\">LISAWEB // FILE VAULT</text></svg>"
     },
     {
         "id": "2",
         "name": "MonteWeb",
         "image": "https://raw.githubusercontent.com/mdbench/MonteWeb/refs/heads/main/MonteWeb.jpg",
         "link": "https://raw.githubusercontent.com/mdbench/MonteWeb/refs/heads/main/MonteWeb.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/MonteWeb/refs/heads/main/README.md",
         "url": "https://demos.matthewbenchimol.com/MonteWeb/",
         "settings": "",
         "notes": "Managing this platform is under development.",
@@ -27,13 +30,15 @@
         "brief": "Allows users to manage MySQL databases in their web browser.",
         "abstract": "Users want a secure MySQL database manager that works. MonteWeb allows users to quickly deploy and manage their MySQL databases.",
         "explanation": "MonteWeb is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
-        "license": "GPL-3.0 license"
+        "license": "GPL-3.0 license",
+        "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"200\" fill=\"#0b0b0e\"/><circle cx=\"200\" cy=\"94\" r=\"76\" fill=\"none\" stroke=\"#27272a\" stroke-dasharray=\"3 5\"/><path d=\"M 118 52 L 118 134 A 46 14 0 0 0 210 134 L 210 52\" fill=\"#121216\" stroke=\"#38bdf8\" stroke-width=\"2\"/><ellipse cx=\"164\" cy=\"52\" rx=\"46\" ry=\"14\" fill=\"#18181c\" stroke=\"#38bdf8\" stroke-width=\"2\"/><path d=\"M 118 80 A 46 14 0 0 0 210 80\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"1.6\"/><path d=\"M 118 108 A 46 14 0 0 0 210 108\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.6\"/><rect x=\"232\" y=\"48\" width=\"68\" height=\"24\" rx=\"4\" fill=\"#121216\" stroke=\"#c084fc\" stroke-width=\"1.6\"/><rect x=\"232\" y=\"84\" width=\"68\" height=\"24\" rx=\"4\" fill=\"#121216\" stroke=\"#10b981\" stroke-width=\"1.6\"/><rect x=\"232\" y=\"120\" width=\"68\" height=\"24\" rx=\"4\" fill=\"#121216\" stroke=\"#38bdf8\" stroke-width=\"1.6\"/><path d=\"M 210 60 L 232 60 M 210 96 L 232 96 M 210 132 L 232 132\" stroke=\"#ffffff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><text x=\"200\" y=\"182\" fill=\"#a1a1aa\" font-family=\"monospace\" font-size=\"9\" text-anchor=\"middle\" letter-spacing=\"1.5\">MONTEWEB // MYSQL ENGINE</text></svg>"
     },
     {
         "id": "3",
         "name": "DartWeb",
         "image": "https://raw.githubusercontent.com/mdbench/DartWeb/refs/heads/main/DartWeb.jpg",
         "link": "https://raw.githubusercontent.com/mdbench/DartWeb/refs/heads/main/DartWeb.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/DartWeb/refs/heads/main/README.md",
         "url": "https://demos.matthewbenchimol.com/DartWeb/",
         "settings": "",
         "notes": "Managing this platform is under development.",
@@ -42,13 +47,15 @@
         "brief": "Allows users to code in their web browser.",
         "abstract": "Users want a secure coding platform that works. DartWeb allows users to quickly deploy and manage their code.",
         "explanation": "DartWeb is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
-        "license": "GPL-3.0 license"
+        "license": "GPL-3.0 license",
+        "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"200\" fill=\"#0b0b0e\"/><rect x=\"94\" y=\"32\" width=\"212\" height=\"124\" rx=\"10\" fill=\"#121216\" stroke=\"#38bdf8\" stroke-width=\"2\"/><line x1=\"94\" y1=\"54\" x2=\"306\" y2=\"54\" stroke=\"#27272a\" stroke-width=\"1.5\"/><circle cx=\"110\" cy=\"43\" r=\"3\" fill=\"#f59e0b\"/><circle cx=\"120\" cy=\"43\" r=\"3\" fill=\"#10b981\"/><circle cx=\"130\" cy=\"43\" r=\"3\" fill=\"#38bdf8\"/><polyline points=\"138,84 118,102 138,120\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"182,84 202,102 182,120\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"166\" y1=\"80\" x2=\"154\" y2=\"124\" stroke=\"#10b981\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><g stroke=\"#38bdf8\" stroke-width=\"2\" stroke-linecap=\"round\"><line x1=\"224\" y1=\"82\" x2=\"282\" y2=\"82\"/><line x1=\"234\" y1=\"102\" x2=\"274\" y2=\"102\" stroke=\"#10b981\"/><line x1=\"224\" y1=\"122\" x2=\"264\" y2=\"122\" stroke=\"#ffffff\"/></g><text x=\"200\" y=\"182\" fill=\"#a1a1aa\" font-family=\"monospace\" font-size=\"9\" text-anchor=\"middle\" letter-spacing=\"1.5\">DARTWEB // CODE RUNTIME</text></svg>"
     },
     {
         "id": "4",
         "name": "LinupWeb",
         "image": "https://raw.githubusercontent.com/mdbench/LinupWeb/refs/heads/main/LinupWeb.jpg",
         "link": "https://raw.githubusercontent.com/mdbench/LinupWeb/refs/heads/main/LinupWeb.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/LinupWeb/refs/heads/main/README.md",
         "url": "https://demos.matthewbenchimol.com/LinupWeb/",
         "settings": "",
         "notes": "Managing this platform is under development.",
@@ -57,13 +64,15 @@
         "brief": "Allows users to manage gits in their web browser.",
         "abstract": "Users want a secure git management platform that works. LinupWeb allows users to quickly manage their gits.",
         "explanation": "LinupWeb is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
-        "license": "GPL-3.0 license"
+        "license": "GPL-3.0 license",
+        "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"200\" fill=\"#0b0b0e\"/><g stroke=\"#27272a\" stroke-width=\"1\" stroke-dasharray=\"4 4\"><line x1=\"80\" y1=\"56\" x2=\"320\" y2=\"56\"/><line x1=\"80\" y1=\"96\" x2=\"320\" y2=\"96\"/><line x1=\"80\" y1=\"136\" x2=\"320\" y2=\"136\"/></g><line x1=\"96\" y1=\"136\" x2=\"304\" y2=\"136\" stroke=\"#38bdf8\" stroke-width=\"2.5\"/><path d=\"M 132 136 C 154 136, 158 96, 182 96 L 246 96 C 266 96, 270 136, 290 136\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"2.4\"/><path d=\"M 182 96 C 198 96, 202 56, 222 56 L 266 56\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.2\"/><circle cx=\"132\" cy=\"136\" r=\"6\" fill=\"#121216\" stroke=\"#ffffff\" stroke-width=\"2.2\"/><circle cx=\"182\" cy=\"96\" r=\"6\" fill=\"#121216\" stroke=\"#c084fc\" stroke-width=\"2.2\"/><circle cx=\"222\" cy=\"56\" r=\"6\" fill=\"#121216\" stroke=\"#10b981\" stroke-width=\"2.2\"/><circle cx=\"266\" cy=\"56\" r=\"6\" fill=\"#10b981\" stroke=\"#ffffff\" stroke-width=\"1.8\"/><circle cx=\"290\" cy=\"136\" r=\"6\" fill=\"#38bdf8\" stroke=\"#ffffff\" stroke-width=\"1.8\"/><text x=\"200\" y=\"182\" fill=\"#a1a1aa\" font-family=\"monospace\" font-size=\"9\" text-anchor=\"middle\" letter-spacing=\"1.5\">LINUPWEB // GIT TOPOLOGY</text></svg>"
     },
     {
         "id": "5",
         "name": "UpDownWeb",
         "image": "https://raw.githubusercontent.com/mdbench/UpDownWeb/refs/heads/main/UpDownWeb.jpg",
         "link": "https://raw.githubusercontent.com/mdbench/UpDownWeb/refs/heads/main/UpDownWeb.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/UpDownWeb/refs/heads/main/README.md",
         "url": "https://demos.matthewbenchimol.com/UpDownWeb/",
         "settings": "",
         "notes": "Managing this platform is under development.",
@@ -72,13 +81,15 @@
         "brief": "Allows users to create markdown in their web browser.",
         "abstract": "Users want a secure markdown management platform that works. UpDownWeb allows users to quickly manage their markdown files.",
         "explanation": "UpDownWeb is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
-        "license": "GPL-3.0 license"
+        "license": "GPL-3.0 license",
+        "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"200\" fill=\"#0b0b0e\"/><rect x=\"94\" y=\"34\" width=\"212\" height=\"120\" rx=\"10\" fill=\"#121216\" stroke=\"#38bdf8\" stroke-width=\"2\"/><line x1=\"200\" y1=\"34\" x2=\"200\" y2=\"154\" stroke=\"#3f3f46\" stroke-width=\"1.5\"/><g stroke=\"#c084fc\" stroke-width=\"2\" stroke-linecap=\"round\"><line x1=\"116\" y1=\"56\" x2=\"116\" y2=\"78\"/><line x1=\"126\" y1=\"56\" x2=\"126\" y2=\"78\"/><line x1=\"110\" y1=\"63\" x2=\"132\" y2=\"63\"/><line x1=\"110\" y1=\"71\" x2=\"132\" y2=\"71\"/></g><line x1=\"140\" y1=\"67\" x2=\"184\" y2=\"67\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"94\" x2=\"180\" y2=\"94\" stroke=\"#71717a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"112\" x2=\"168\" y2=\"112\" stroke=\"#71717a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"130\" x2=\"184\" y2=\"130\" stroke=\"#10b981\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polyline points=\"224,116 224,72 244,96 264,72 264,116\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"282\" y1=\"72\" x2=\"282\" y2=\"114\" stroke=\"#10b981\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"273,104 282,116 291,104\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"200\" y=\"182\" fill=\"#a1a1aa\" font-family=\"monospace\" font-size=\"9\" text-anchor=\"middle\" letter-spacing=\"1.5\">UPDOWNWEB // MARKDOWN</text></svg>"
     },
     {
         "id": "6",
         "name": "UltraWeb",
         "image": "https://raw.githubusercontent.com/mdbench/UltraWeb/refs/heads/main/UltraWeb.jpg",
         "link": "https://raw.githubusercontent.com/mdbench/UltraWeb/refs/heads/main/UltraWeb.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/UltraWeb/refs/heads/main/README.md",
         "url": "https://demos.matthewbenchimol.com/UltraWeb/",
         "settings": "",
         "notes": "Managing this platform is under development.",
@@ -87,13 +98,15 @@
         "brief": "Allows users to process and analyze datasets in their web browser.",
         "abstract": "Users want a secure statistics platform that works. UltraWeb allows users to quickly manage their datasets.",
         "explanation": "UltraWeb is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
-        "license": "GPL-3.0 license"
+        "license": "GPL-3.0 license",
+        "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"200\" fill=\"#0b0b0e\"/><line x1=\"84\" y1=\"144\" x2=\"316\" y2=\"144\" stroke=\"#3f3f46\" stroke-width=\"1.6\"/><line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"150\" stroke=\"#3f3f46\" stroke-dasharray=\"3 4\"/><g fill=\"#18181c\" stroke=\"#38bdf8\" stroke-width=\"1.4\"><rect x=\"104\" y=\"124\" width=\"24\" height=\"20\"/><rect x=\"134\" y=\"98\" width=\"24\" height=\"46\"/><rect x=\"164\" y=\"64\" width=\"24\" height=\"80\"/><rect x=\"194\" y=\"48\" width=\"24\" height=\"96\" stroke=\"#10b981\"/><rect x=\"224\" y=\"76\" width=\"24\" height=\"68\"/><rect x=\"254\" y=\"110\" width=\"24\" height=\"34\"/></g><path d=\"M 92 142 C 142 142, 166 42, 206 42 C 246 42, 266 142, 308 142\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"2.5\"/><circle cx=\"206\" cy=\"42\" r=\"4\" fill=\"#ffffff\"/><text x=\"200\" y=\"182\" fill=\"#a1a1aa\" font-family=\"monospace\" font-size=\"9\" text-anchor=\"middle\" letter-spacing=\"1.5\">ULTRAWEB // STATS LAB</text></svg>"
     },
     {
         "id": "7",
         "name": "HelioWeb",
         "image": "https://raw.githubusercontent.com/mdbench/HelioWeb/refs/heads/main/HelioWeb.jpg",
         "link": "https://raw.githubusercontent.com/mdbench/HelioWeb/refs/heads/main/HelioWeb.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/HelioWeb/refs/heads/main/README.md",
         "url": "https://demos.matthewbenchimol.com/HelioWeb/",
         "settings": "",
         "notes": "Managing this platform is under development.",
@@ -102,13 +115,15 @@
         "brief": "Allows users to view pictures in their web browser.",
         "abstract": "Users want a secure gallery platform that works. HelioWeb allows users to quickly manage their datasets.",
         "explanation": "HelioWeb is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
-        "license": "GPL-3.0 license"
+        "license": "GPL-3.0 license",
+        "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"200\" fill=\"#0b0b0e\"/><rect x=\"98\" y=\"34\" width=\"124\" height=\"120\" rx=\"8\" fill=\"#121216\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"134\" cy=\"64\" r=\"10\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\"/><polyline points=\"108,138 146,96 172,122 194,90 212,138\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><rect x=\"234\" y=\"34\" width=\"68\" height=\"55\" rx=\"6\" fill=\"#121216\" stroke=\"#c084fc\" stroke-width=\"1.8\"/><circle cx=\"268\" cy=\"61\" r=\"14\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.6\"/><rect x=\"234\" y=\"99\" width=\"68\" height=\"55\" rx=\"6\" fill=\"#121216\" stroke=\"#38bdf8\" stroke-width=\"1.8\"/><polyline points=\"244,142 262,120 276,134 292,114\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"200\" y=\"182\" fill=\"#a1a1aa\" font-family=\"monospace\" font-size=\"9\" text-anchor=\"middle\" letter-spacing=\"1.5\">HELIOWEB // IMAGE GALLERY</text></svg>"
     },
     {
         "id": "8",
         "name": "HollyWeb",
         "image": "https://raw.githubusercontent.com/mdbench/HollyWeb/refs/heads/main/HollyWeb.jpg",
         "link": "https://raw.githubusercontent.com/mdbench/HollyWeb/refs/heads/main/HollyWeb.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/HollyWeb/refs/heads/main/README.md",
         "url": "https://demos.matthewbenchimol.com/HollyWeb/",
         "settings": "",
         "notes": "Managing this platform is under development.",
@@ -117,13 +132,15 @@
         "brief": "Allows users to view movie files in their web browser.",
         "abstract": "Users want a secure movie platform that works. HollyWeb allows users to quickly manage their movies.",
         "explanation": "HollyWeb is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
-        "license": "GPL-3.0 license"
+        "license": "GPL-3.0 license",
+        "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"200\" fill=\"#0b0b0e\"/><rect x=\"92\" y=\"34\" width=\"216\" height=\"122\" rx=\"10\" fill=\"#121216\" stroke=\"#38bdf8\" stroke-width=\"2\"/><line x1=\"92\" y1=\"52\" x2=\"308\" y2=\"52\" stroke=\"#27272a\" stroke-width=\"1.4\"/><line x1=\"92\" y1=\"132\" x2=\"308\" y2=\"132\" stroke=\"#27272a\" stroke-width=\"1.4\"/><g fill=\"#3f3f46\"><rect x=\"108\" y=\"40\" width=\"10\" height=\"6\" rx=\"1\"/><rect x=\"134\" y=\"40\" width=\"10\" height=\"6\" rx=\"1\"/><rect x=\"160\" y=\"40\" width=\"10\" height=\"6\" rx=\"1\"/><rect x=\"230\" y=\"40\" width=\"10\" height=\"6\" rx=\"1\"/><rect x=\"256\" y=\"40\" width=\"10\" height=\"6\" rx=\"1\"/><rect x=\"282\" y=\"40\" width=\"10\" height=\"6\" rx=\"1\"/></g><polygon points=\"186,70 186,114 224,92\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"112\" y1=\"144\" x2=\"288\" y2=\"144\" stroke=\"#3f3f46\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"144\" x2=\"214\" y2=\"144\" stroke=\"#10b981\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"214\" cy=\"144\" r=\"4\" fill=\"#ffffff\"/><text x=\"200\" y=\"182\" fill=\"#a1a1aa\" font-family=\"monospace\" font-size=\"9\" text-anchor=\"middle\" letter-spacing=\"1.5\">HOLLYWEB // CINEMA STREAM</text></svg>"
     },
     {
         "id": "9",
         "name": "TopWeb",
         "image": "https://raw.githubusercontent.com/mdbench/TopWeb/refs/heads/main/TopWeb.jpg",
         "link": "https://raw.githubusercontent.com/mdbench/TopWeb/refs/heads/main/TopWeb.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/TopWeb/refs/heads/main/README.md",
         "url": "https://demos.matthewbenchimol.com/TopWeb/",
         "settings": "",
         "notes": "Managing this platform is under development.",
@@ -132,13 +149,15 @@
         "brief": "Allows users to view comic book files in their web browser.",
         "abstract": "Users want a secure comic book reader that works. TopWeb allows users to quickly manage and view their comic books.",
         "explanation": "TopWeb is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
-        "license": "GPL-3.0 license"
+        "license": "GPL-3.0 license",
+        "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"200\" fill=\"#0b0b0e\"/><rect x=\"114\" y=\"30\" width=\"172\" height=\"128\" rx=\"6\" fill=\"#121216\" stroke=\"#38bdf8\" stroke-width=\"2\"/><polygon points=\"126,42 204,42 192,88 126,88\" fill=\"#18181c\" stroke=\"#c084fc\" stroke-width=\"1.6\"/><polygon points=\"212,42 274,42 274,88 200,88\" fill=\"#18181c\" stroke=\"#38bdf8\" stroke-width=\"1.6\"/><polygon points=\"126,96 274,96 274,146 126,146\" fill=\"#18181c\" stroke=\"#10b981\" stroke-width=\"1.6\"/><ellipse cx=\"162\" cy=\"64\" rx=\"22\" ry=\"12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1.4\"/><polyline points=\"150,74 144,82 158,76\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1.4\"/><polygon points=\"200,104 206,116 220,118 209,126 212,139 200,132 188,139 191,126 180,118 194,116\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><text x=\"200\" y=\"182\" fill=\"#a1a1aa\" font-family=\"monospace\" font-size=\"9\" text-anchor=\"middle\" letter-spacing=\"1.5\">TOPWEB // COMIC READER</text></svg>"
     },
     {
         "id": "10",
         "name": "BrickWeb",
         "image": "https://raw.githubusercontent.com/mdbench/BrickWeb/refs/heads/main/BrickWeb.jpg",
         "link": "https://raw.githubusercontent.com/mdbench/BrickWeb/refs/heads/main/BrickWeb.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/BrickWeb/refs/heads/main/README.md",
         "url": "https://demos.matthewbenchimol.com/BrickWeb/",
         "settings": "",
         "notes": "Managing this platform is under development.",
@@ -147,13 +166,15 @@
         "brief": "Allows users to view and edit spreadsheet files in their web browser.",
         "abstract": "Users want a secure spreadsheet creator that works. BrickWeb allows users to quickly manage and view their spreadsheets.",
         "explanation": "BrickWeb is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
-        "license": "GPL-3.0 license"
+        "license": "GPL-3.0 license",
+        "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"200\" fill=\"#0b0b0e\"/><rect x=\"98\" y=\"32\" width=\"204\" height=\"124\" rx=\"8\" fill=\"#121216\" stroke=\"#38bdf8\" stroke-width=\"2\"/><line x1=\"98\" y1=\"56\" x2=\"302\" y2=\"56\" stroke=\"#3f3f46\" stroke-width=\"1.5\"/><text x=\"112\" y=\"48\" fill=\"#c084fc\" font-family=\"monospace\" font-size=\"11\" font-weight=\"bold\">fx</text><line x1=\"134\" y1=\"44\" x2=\"240\" y2=\"44\" stroke=\"#71717a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><g stroke=\"#27272a\" stroke-width=\"1.4\"><line x1=\"98\" y1=\"80\" x2=\"302\" y2=\"80\"/><line x1=\"98\" y1=\"105\" x2=\"302\" y2=\"105\"/><line x1=\"98\" y1=\"130\" x2=\"302\" y2=\"130\"/><line x1=\"142\" y1=\"56\" x2=\"142\" y2=\"156\"/><line x1=\"196\" y1=\"56\" x2=\"196\" y2=\"156\"/><line x1=\"250\" y1=\"56\" x2=\"250\" y2=\"156\"/></g><rect x=\"196\" y=\"80\" width=\"54\" height=\"25\" fill=\"rgba(16, 185, 129, 0.14)\" stroke=\"#10b981\" stroke-width=\"2.2\"/><circle cx=\"250\" cy=\"105\" r=\"3\" fill=\"#10b981\"/><text x=\"200\" y=\"182\" fill=\"#a1a1aa\" font-family=\"monospace\" font-size=\"9\" text-anchor=\"middle\" letter-spacing=\"1.5\">BRICKWEB // SPREADSHEET</text></svg>"
     },
     {
         "id": "11",
         "name": "RetroGradeEmulator",
         "image": "https://raw.githubusercontent.com/mdbench/RetroGradeEmulator/refs/heads/main/RetroGradeEmulator.jpg",
         "link": "https://raw.githubusercontent.com/mdbench/RetroGradeEmulator/refs/heads/main/RetroGradeEmulator.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/RetroGradeEmulator/refs/heads/main/README.md",
         "url": "https://demos.matthewbenchimol.com/RetroGradeEmulator/",
         "settings": "",
         "notes": "Managing this platform is under development.",
@@ -162,6 +183,7 @@
         "brief": "Allows users to emulate NES, SNES, and GBA files in their web browser.",
         "abstract": "Users want a secure retro gaming emulator that works. RetroGradeEmulator allows users to quickly spin up their ROMs and play them.",
         "explanation": "RetroGradeEmulator is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
-        "license": "GPL-3.0 license"
+        "license": "GPL-3.0 license",
+        "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"200\" fill=\"#0b0b0e\"/><rect x=\"94\" y=\"36\" width=\"212\" height=\"118\" rx=\"16\" fill=\"#121216\" stroke=\"#c084fc\" stroke-width=\"2\"/><rect x=\"152\" y=\"50\" width=\"96\" height=\"76\" rx=\"6\" fill=\"#09090b\" stroke=\"#38bdf8\" stroke-width=\"1.6\"/><g stroke=\"#27272a\" stroke-width=\"1\"><line x1=\"156\" y1=\"66\" x2=\"244\" y2=\"66\"/><line x1=\"156\" y1=\"82\" x2=\"244\" y2=\"82\"/><line x1=\"156\" y1=\"98\" x2=\"244\" y2=\"98\"/><line x1=\"156\" y1=\"114\" x2=\"244\" y2=\"114\"/></g><polygon points=\"200,72 214,96 186,96\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.8\"/><g stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"><line x1=\"124\" y1=\"78\" x2=\"124\" y2=\"106\"/><line x1=\"110\" y1=\"92\" x2=\"138\" y2=\"92\"/></g><circle cx=\"268\" cy=\"98\" r=\"5.5\" fill=\"#10b981\"/><circle cx=\"284\" cy=\"84\" r=\"5.5\" fill=\"#c084fc\"/><line x1=\"184\" y1=\"138\" x2=\"196\" y2=\"134\" stroke=\"#71717a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"206\" y1=\"138\" x2=\"218\" y2=\"134\" stroke=\"#71717a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"200\" y=\"182\" fill=\"#a1a1aa\" font-family=\"monospace\" font-size=\"9\" text-anchor=\"middle\" letter-spacing=\"1.5\">RETROGRADE // NES·SNES·GBA</text></svg>"
     }
 ]
