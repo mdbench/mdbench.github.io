@@ -287,5 +287,39 @@
         "explanation": "aiR is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
         "license": "GPL-3.0 license",
         "svg": ""
+    },
+    {
+        "id": "18",
+        "name": "ScyWeb",
+        "image": "https://raw.githubusercontent.com/mdbench/ScyWeb/refs/heads/main/ScyWebLogo.jpg",
+        "link": "https://raw.githubusercontent.com/mdbench/ScyWeb/refs/heads/main/ScyWeb.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/ScyWeb/refs/heads/main/README.md",
+        "url": "https://demos.matthewbenchimol.com/ScyWeb/ScyWeb.html",
+        "settings": "",
+        "notes": "Managing this platform is under development.",
+        "cost": "Free",
+        "catalog": "https://raw.githubusercontent.com/mdbench/mdbench.github.io/refs/heads/main/static/data/scyweb.json",
+        "brief": "Allows users to cipher and uncipher images from their web browser.",
+        "abstract": "Users want a secure cipher to obfuscate sensitive images. ScyWeb allows users to scramble and unscramble images.",
+        "explanation": "ScyWeb is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
+        "license": "GPL-3.0 license",
+        "svg": ""
+    },
+    {
+        "id": "19",
+        "name": "AttackChess",
+        "image": "https://raw.githubusercontent.com/mdbench/ScyWeb/refs/heads/main/game2gamer/attackchess/attackchess.jpg",
+        "link": "https://raw.githubusercontent.com/mdbench/ScyWeb/refs/heads/main/game2gamer/attackchess/attackchess.html",
+        "readme": "https://raw.githubusercontent.com/mdbench/ScyWeb/refs/heads/main/game2gamer/attackchess/README.md",
+        "url": "https://demos.matthewbenchimol.com/ScyWeb/game2gamer/attackchess/attackchess.html",
+        "settings": "",
+        "notes": "Managing this platform is under development.",
+        "cost": "Free",
+        "catalog": "https://raw.githubusercontent.com/mdbench/mdbench.github.io/refs/heads/main/static/data/attackchess.json",
+        "brief": "Allows users to play and train Chess from their web browser.",
+        "abstract": "Users want a cutting edge platform to train their Chess skills. Attack Chess allows users to play against a new statistical method that does better than grandmaster chess algorithms.",
+        "explanation": "Attack Chess is a deployable web application. They can be deployed quickly and do not need an application update to be deployed or updated.",
+        "license": "GPL-3.0 license",
+        "svg": ""
     }
 ]
